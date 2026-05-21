@@ -1,0 +1,34 @@
+{
+  "id": "globex",
+  "name": "Globex Industries",
+  "tagline": "Secure sign-in for Globex partners",
+  "logo": "/firms/globex.svg",
+  "logoAlt": "Globex Industries logo",
+  "colors": {
+    "primary": "#0d9488",
+    "primaryHover": "#0f766e",
+    "background": "#f0fdfa",
+    "surface": "#ffffff",
+    "text": "#134e4a",
+    "textMuted": "#0f766e",
+    "border": "#99f6e4",
+    "error": "#e11d48"
+  },
+  "features": {
+    "showRememberMe": false,
+    "showForgotPassword": true,
+    "showSignUp": true
+  },
+  "signUpLabel": "Register as a partner",
+  "signUpHref": "#register",
+  "forgotPasswordHref": "#reset",
+  "footer": {
+    "links": [
+      { "label": "Partner program", "href": "#partners" },
+      { "label": "Security", "href": "#security" },
+      { "label": "Contact", "href": "#contact" }
+    ],
+    "copyright": "© 2026 Globex Industries Ltd."
+  },
+  "supportEmail": "security@globex.com"
+}

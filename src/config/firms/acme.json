@@ -1,0 +1,31 @@
+{
+  "id": "acme",
+  "name": "Acme Corporation",
+  "tagline": "Access your Acme workspace",
+  "logo": "/firms/acme.svg",
+  "logoAlt": "Acme Corporation logo",
+  "colors": {
+    "primary": "#c2410c",
+    "primaryHover": "#9a3412",
+    "background": "#fff7ed",
+    "surface": "#ffffff",
+    "text": "#431407",
+    "textMuted": "#9a3412",
+    "border": "#fed7aa",
+    "error": "#b91c1c"
+  },
+  "features": {
+    "showRememberMe": true,
+    "showForgotPassword": true,
+    "showSignUp": false
+  },
+  "forgotPasswordHref": "mailto:help@acme.com",
+  "footer": {
+    "links": [
+      { "label": "Employee portal", "href": "#portal" },
+      { "label": "IT support", "href": "#support" }
+    ],
+    "copyright": "© 2026 Acme Corporation"
+  },
+  "supportEmail": "help@acme.com"
+}

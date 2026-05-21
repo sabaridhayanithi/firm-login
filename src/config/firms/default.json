@@ -1,0 +1,31 @@
+{
+  "id": "default",
+  "name": "Your Company",
+  "tagline": "Sign in to continue",
+  "colors": {
+    "primary": "#2563eb",
+    "primaryHover": "#1d4ed8",
+    "background": "#f1f5f9",
+    "surface": "#ffffff",
+    "text": "#0f172a",
+    "textMuted": "#64748b",
+    "border": "#e2e8f0",
+    "error": "#dc2626"
+  },
+  "features": {
+    "showRememberMe": true,
+    "showForgotPassword": true,
+    "showSignUp": true
+  },
+  "signUpLabel": "Create an account",
+  "signUpHref": "#signup",
+  "forgotPasswordHref": "#forgot",
+  "footer": {
+    "links": [
+      { "label": "Privacy", "href": "#privacy" },
+      { "label": "Terms", "href": "#terms" }
+    ],
+    "copyright": "© 2026 Your Company. All rights reserved."
+  },
+  "supportEmail": "support@example.com"
+}
